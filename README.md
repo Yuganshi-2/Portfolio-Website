@@ -1,1 +1,1 @@
-Replace index.html and styles.css in the root of your GitHub Pages repository. If replacing the whole website, upload all files in this folder. Commit the changes, wait until GitHub Pages deployment completes, then reload. The stylesheet URL includes a version query to avoid stale cached styles. Original layout and script retained; compact typography only.
+
