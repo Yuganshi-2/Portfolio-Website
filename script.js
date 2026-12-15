@@ -1,7 +1,7 @@
 'use strict';
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)], clamp=x=>Math.max(0,Math.min(1,x));
 $('#year').textContent=new Date().getFullYear();
-const reduced=matchMedia('(prefers-reduced-motion: reduce)');let staticMode=reduced.matches||new URLSearchParams(location.search).has('static');
+const reduced=matchMedia('(prefers-reduced-motion: reduce)');let staticMode=true;
 const motion=$('#motionControl');function setMotion(){document.body.classList.toggle('static-motion',staticMode);motion.textContent=staticMode?'▶':'Ⅱ';motion.setAttribute('aria-label',staticMode?'Enable scroll animation':'Switch to static story');updateScroll();}
 const menu=$('#menuToggle'), mobile=$('#mobileMenu');menu.addEventListener('click',()=>{const open=menu.getAttribute('aria-expanded')!=='true';menu.setAttribute('aria-expanded',String(open));mobile.classList.toggle('open',open)});$$('#mobileMenu a').forEach(a=>a.addEventListener('click',()=>{menu.setAttribute('aria-expanded','false');mobile.classList.remove('open')}));
 if('IntersectionObserver'in window){document.documentElement.classList.add('js');const ob=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in-view');ob.unobserve(e.target)}}),{threshold:.08});$$('.reveal').forEach(e=>ob.observe(e))}
