@@ -15,3 +15,74 @@
 
 /* Keep decorative typography within the viewport in static mode. */
 .static-motion .scene-type{overflow:hidden}
+/* Reduced typography across the website */
+
+.hero-title {
+    font-size: clamp(32px, 4.5vw, 65px) !important;
+}
+
+.section-heading h2,
+.performance-copy h2,
+.credentials-intro h2,
+.case-copy h2 {
+    font-size: clamp(30px, 4vw, 55px);
+    line-height: 1.08;
+}
+
+.hero-lead {
+    font-size: clamp(16px, 1.6vw, 22px);
+}
+
+.about-copy p {
+    font-size: 17px;
+}
+
+.about-metrics strong {
+    font-size: clamp(28px, 3vw, 45px);
+}
+
+.about-metrics span {
+    font-size: 13px;
+}
+
+.story-card h3 {
+    font-size: clamp(26px, 3vw, 40px);
+}
+
+.story-card p {
+    font-size: 16px;
+}
+
+.section-kicker,
+.eyebrow {
+    font-size: 15px;
+}
+
+.case-copy p:not(.section-kicker),
+.performance-copy > p:last-child {
+    font-size: 17px;
+}
+
+.capability-grid h3 {
+    font-size: 25px;
+}
+
+.capability-grid p {
+    font-size: 15px;
+}
+
+.contact h2 {
+    font-size: clamp(40px, 6vw, 80px);
+}
+
+.contact-inner > p:not(.section-kicker) {
+    font-size: 17px;
+}
+
+.performance-stage > strong {
+    font-size: clamp(40px, 6vw, 75px);
+}
+
+.project-dialog h2 {
+    font-size: clamp(28px, 4vw, 45px);
+}
