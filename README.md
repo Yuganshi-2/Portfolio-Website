@@ -1,1 +1,1 @@
-
+Upload index.html, favicon.svg and Yuganshi_Singhal_Resume.pdf into the existing GitHub Pages publishing folder. CSS and JavaScript are embedded in index.html; external styles.css and script.js are not required. Existing files may be left in place.
