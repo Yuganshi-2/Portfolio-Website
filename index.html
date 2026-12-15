@@ -35,34 +35,24 @@
 .dialog-intro{font-size:17px}
 @media(max-width:680px){.hero-title{font-size:clamp(30px,8vw,48px)}.hero-lead{font-size:16px}.story-card h3{font-size:28px}.about-copy p{font-size:16px}.performance-stage>span{font-size:17px}}
 
-/* Dark theme for Community Experience and Performance only. */
-.community-experience.light,
+/* Light section with dark gradient performance card. */
 .performance.light {
-    background: #000;
-    color: #f5f5f7;
+    background: #f5f5f7;
+    color: #1d1d1f;
 }
-.community-experience .community-card,
 .performance .performance-stage {
     background: #101013;
     color: #f5f5f7;
     border: 1px solid #ffffff21;
     box-shadow: 0 18px 45px #0005;
 }
-.community-card .community-top,
-.community-card p,
 .performance .performance-copy > p:last-child,
 .performance .performance-stage > p,
 .performance .performance-stats span {
     color: #a1a1a6;
 }
-.community-card .community-top strong,
 .performance .performance-stage > strong {
     color: #a4edf2;
-}
-.community-card .about-tags span {
-    background: #ffffff09;
-    border-color: #ffffff35;
-    color: #b9dbe4;
 }
 .performance .performance-tab {
     background: #242427;
@@ -77,6 +67,50 @@
 .performance .performance-stats article {
     border-top-color: #ffffff26;
 }
+
+
+/* Child Education Intern: light section, dark gradient card like Selected Projects. */
+.community-experience .community-card {
+    background: radial-gradient(circle at 68% 67%, #195e51, #0c2827 45%, #06110f);
+    color: #f5f5f7;
+    border: 1px solid #ffffff16;
+    box-shadow: 0 20px 50px #0002;
+}
+.community-experience .community-top,
+.community-experience .community-card p {
+    color: #ffffffb8;
+}
+.community-experience .community-top strong {
+    color: #a4edf2;
+}
+.community-experience .community-card .about-tags span {
+    background: #ffffff0d;
+    color: #d4e7e3;
+    border-color: #ffffff30;
+}
+
+
+/* Performance: light section with teal gradient card. */
+#performance .performance-stage {
+    background: radial-gradient(circle at 68% 67%, #195e51, #0c2827 45%, #06110f);
+    border-color: #ffffff26;
+}
+#performance .performance-stage > p,
+#performance .performance-stats span { color: #ffffffb8; }
+#performance .performance-stats strong { color: #a4edf2; }
+#performance .performance-stats article { border-top-color: #ffffff30; }
+#performance .performance-tab:not(.active) {
+    background: #e4e4e8;
+    color: #1d1d1f;
+    border-color: #d2d2d7;
+}
+#performance .performance-copy > p:last-child { color: #6e6e73; }
+#performance .performance-tab.active {
+    background: #102c2a;
+    color: #a4edf2;
+    border-color: #102c2a;
+}
+#performance .performance-stage { box-shadow: 0 20px 50px #0002; }
 
 </style><link rel="icon" href="favicon.svg" type="image/svg+xml"></head><body class="static-motion"><a class="skip-link" href="#main">Skip to content</a><div class="scroll-progress" aria-hidden="true"><span id="scrollProgress"></span></div><header class="global-nav"><div class="nav-shell"><a class="identity" href="#home"><span class="identity-mark">YS</span><span>Yuganshi Singhal</span></a><nav class="global-links" aria-label="Primary navigation"><a href="#about">About</a><a href="#work">Work</a><a href="#experience">Experience</a><a href="#capabilities">Capabilities</a><a href="#credentials">Credentials</a></nav><a class="nav-cta" href="#contact">Contact</a><button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="mobileMenu">☰</button></div><nav class="mobile-menu" id="mobileMenu"><a href="#about">About</a><a href="#work">Work</a><a href="#experience">Experience</a><a href="#capabilities">Capabilities</a><a href="#credentials">Credentials</a><a href="#contact">Contact</a></nav></header><div class="local-nav" id="localNav"><div class="local-shell"><a class="local-title" href="#home">Yuganshi Singhal · Portfolio</a><nav aria-label="Quick links"><a href="#home">Overview</a><a href="#work">Projects</a><a href="#contact">Contact</a><a class="resume-button" href="Yuganshi_Singhal_Resume.pdf" download>Resume</a></nav></div></div><main id="main">
 <section class="hero" id="home"><div class="hero-glow"></div><div class="hero-copy"><p class="eyebrow reveal"></p><h1 class="hero-title reveal">Yuganshi <br><span>Singhal</span></h1><p class="hero-lead reveal">I turn data into clear insights and practical decisions. I’m a Biotechnology undergraduate at Amity University, building skills across SQL, Excel, Python and Power BI, with projects spanning healthcare, renewable energy and business analytics.</p><div class="hero-actions reveal"><a class="button button-light" href="#work">Explore my projects</a><a class="button button-ghost" href="Yuganshi_Singhal_Resume.pdf" download>Download resume ↓</a></div></div><div class="hero-product reveal"><div class="hero-device" id="heroDevice"><div class="hero-screen"><div class="screen-chrome"><div class="screen-dots"><i></i><i></i><i></i></div><span>YUGANSHI / ANALYTICS OS</span><span class="screen-status"><i></i> SOLAR ANALYSIS</span></div><div class="screen-body"><div class="analytics-panel"><span class="tiny-label">RENEWABLE ENERGY · INTERNSHIP CASE STUDY</span><h3>Plant generation comparison</h3><div class="energy-bars"><div class="energy-row"><span>Plant 1</span><b style="--v:100%">5.38M</b></div><div class="energy-row"><span>Plant 2</span><b style="--v:83.27%">4.48M</b></div></div><span class="chart-note">Energy generation (kWh) · Resume-reported results</span></div><aside class="model-panel"><span class="tiny-label">INVERTER ANALYSIS</span><strong>44</strong><small>Inverters across 2 utility-scale plants</small><div class="mini-bars"><i style="--v:100%"></i><i style="--v:83.27%"></i></div><small>6 underperforming inverters flagged</small><ul><li>SQL</li><li>POWER BI</li><li>ENERGY</li><li>KPIs</li></ul></aside></div></div><div class="hero-base"></div></div></div><div class="hero-meta reveal"><span>Data Analytics Intern · Sterling and Wilson Renewable Energy</span><span>Amity University · B.Tech Biotechnology 2027</span><span>Python · SQL · Power BI</span></div></section>
